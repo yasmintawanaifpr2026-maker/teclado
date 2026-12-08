@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Projeto</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <div class="perfil">
+                <img src="D_NQ_NP_891798-MLB113198760286_072026-O-capa-botijao-gas-13kg-oxford-premium-resistente-cozinha.webp" alt="">
+            </div>
+            <div class="amarelo1"><a href="#">Início</a></div>
+            <div class="amarelo2"><a href="#">Produto</a></div>
+            <div class="amarelo3"><a href="#">Sobre</a></div>
+            <div class="amarelo4"><a href="#">Contato</a></div>
+        </header>
+        <section>
+            <div class="quadradao">
+                <img src="D_NQ_NP_2X_617425-MLB117742478479_092026-F-teclado-gamer-freewolf-m87-dual-mode-tkl-pbt-rgb-4000mah.webp" alt="">
+            </div>
+            <div class="retanguloy1">Teclado sem fio</div>
+            <div class="retanguloy2">Praticidade e conforto para estudar e trabalhar.</div>
+            <div class="retanguloy3">R$ 129,90 na promoção de blackfriday!</div>
+            <button id="interesse">Tenho interesse</button>
+        </section>
+        <div id="extra" class="hide">
+            <section>
+                <article>
+                    <div class="poster1">
+                        <div class="green1">Características do produto</div>
+                        <div class="y1">
+                            <ul>
+                                <li>Conexão Bluetooth</li>
+                                <li>Teclas silenciosas</li>
+                                <li>Formato compacto</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+                <article>
+                    <div class="poster2">
+                        <div class="green2">Sobre a loja</div>
+                        <div class="y2">A Tech Conecta é uma loja fictícia de acessórios de informática criada como projeto escolar.</div>
+                    </div>
+                </article>
+            </section>
+            <section>
+                <div class="c3">
+                    <div class="big1">Entre em contato</div>
+                    <div class="g1">Nome</div>
+                    <div class="g2">Produto</div>
+                    <div class="g3">E-mail</div>
+                    <div class="g4">Quantidade</div>
+                    <textarea name="" id="y1"></textarea>
+                    <textarea name="" id="y2"></textarea>
+                    <select name="" id="y3">
+                        <option value="">Teclado</option>
+                        <option value="">Teclado sem fio</option>
+                        <option value="">Mouse</option>
+                        <option value="">Mouse sem fio</option>
+                    </select>
+                    <textarea name="" id="y4"></textarea>
+                    <div class="big2">Mensagem</div>
+                    <div class="big3">Quero receber novidades.</div>
+                    <textarea name="" placeholder="Escreva sua dúvida sobre o produto." id="BY"></textarea>
+                    <div class="my"></div>
+                    <label class="check-container">
+                        <input type="checkbox" />
+                    </label>
+                    <button>Enviar mensagem</button>
+                </div>
+            </section>
+        </div>
+        <footer>
+            <div class="amarelo">Tech Conecta º 2026</div>
+        </footer>
+        <script>
+            const variavel = document.getElementById("interesse");
+            const variavel2 = document.getElementById("extra");
+
+            variavel.addEventListener("click", function() {
+                variavel2.classList.remove("hide");
+
+                variavel2.scrollIntoView({ behavior: "smooth" });
+            });
+        </script>
+    </body>
+</html>
